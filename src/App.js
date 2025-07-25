@@ -1,0 +1,1 @@
+// Hier kommt der Code für App.js rein – du kannst deinen eigenen einfügen.
