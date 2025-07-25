@@ -83,8 +83,6 @@ const App = () => {
   );
 };
 
-export default App;
-
 
 // Beim Puzzle initialisieren:
 newPieces.push({
